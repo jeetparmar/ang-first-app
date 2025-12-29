@@ -1,0 +1,18 @@
+<div class="card mt-4">
+  <div class="card-header">
+    <div class="hstack">
+      <div class="p-2"><strong>Item Details</strong></div>
+      <div class="p-2 ms-auto">
+        <button class="btn btn-sm btn-primary" (click)="goBack()">Back</button>
+      </div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="vstack gap-2">
+      <div>
+        <p><strong>ID:</strong> {{ item.id }}</p>
+        <p><strong>Name:</strong> {{ item.name }}</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,58 @@
+<div class="card mt-4">
+  <div class="card-header">
+    <div class="p-2"><strong>Add Complaint</strong></div>
+  </div>
+  <div class="card-body">
+    <div class="vstack gap-2">
+      <div class="form-floating">
+        <select class="form-select" id="floatingSelectYouAre">
+          <option selected>Please Select</option>
+          <option value="1">Employee/Worker</option>
+          <option value="2">Employer</option>
+        </select>
+        <label for="floatingSelectYouAre">You are the ...</label>
+      </div>
+      <div class="form-floating">
+        <select class="form-select" id="floatingSelectType">
+          <option selected>Please Select</option>
+          <option value="1">Named Complaint</option>
+          <option value="2">Anonymous</option>
+          <option value="3">Inspection</option>
+        </select>
+        <label for="floatingSelectType">Type</label>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div class="p-1">Contact Information</div>
+        </div>
+        <div class="card-body">
+          <div class="vstack gap-2">
+            <div class="form-floating">
+              <input
+                type="firstName"
+                class="form-control"
+                id="floatingInputFirstName"
+                placeholder="Enter first name"
+              />
+              <label for="floatingInputFirstName">First Name</label>
+            </div>
+            <div class="form-floating">
+              <input
+                type="lastName"
+                class="form-control"
+                id="floatingInputLastName"
+                placeholder="Enter last name"
+              />
+              <label for="floatingInputLastName">Last Name</label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-2 ms-auto">
+        <button class="btn btn-sm btn-primary" (click)="addComplaint()">
+          Save Complaint
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
